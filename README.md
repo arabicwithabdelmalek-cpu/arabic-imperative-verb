@@ -4,4 +4,4 @@
 
 إعداد أ. سارة صابر
 
-افتح الدرس: https://arabicwithabdelmalek-cpu.github.io/arabic-imperative-verb/
+افتح الدرس: https://sara-saber-arabic.vercel.app
